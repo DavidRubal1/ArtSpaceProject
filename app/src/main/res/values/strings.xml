@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Art Space Project</string>
+    <string name="image1_description">Robot Project CAD Model</string>
+    <string name="image2_description">Scientific Figure of Cat</string>
+    <string name="image3_description">Pixel Art Game Background</string>
+
+    <string name="image1_details">Robot Team F4 (2026)</string>
+    <string name="image2_details">(Artist Unknown) (Year unknown)</string>
+    <string name="image3_details">David Rubal (2025)</string>
+
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
 </resources>
